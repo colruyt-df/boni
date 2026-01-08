@@ -1,6 +1,7 @@
 .columns > div {
   display: flex;
   flex-direction: column;
+  background-color: aqua;
 }
 
 .columns img {
@@ -24,6 +25,7 @@
     align-items: center;
     flex-direction: unset;
     gap: 24px;
+    background-color: aqua;
   }
 
   .columns > div > div {
